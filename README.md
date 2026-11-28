@@ -30,6 +30,14 @@ A self-hosted audio memory for web, desktop and wearable clients. It tells speak
 
 &nbsp;
 
+<a href="https://github.com/NeoLabs-Systems/NeoCloud"><img src="assets/neocloud.svg" width="100%" alt="NeoCloud: the cloud you host yourself. Files, signatures, notes and photos in one place."></a>
+
+A self-hosted alternative to Nextcloud, built on Go, desktop clients included. AI that sorts your files, document signatures, notes, photos and per-file end-to-end encryption.
+
+[Project site](https://neolabs-systems.github.io/NeoCloud/) · [Source](https://github.com/NeoLabs-Systems/NeoCloud) · ![stars](https://img.shields.io/github/stars/NeoLabs-Systems/NeoCloud?style=flat-square&label=%E2%98%85&color=0D110F&labelColor=0D110F)
+
+&nbsp;
+
 <img src="assets/neocourier.svg" width="100%" alt="NeoCourier: a delivery robot for the house. It maps the floors, drives to a place, waits, and comes back.">
 
 Two hub motors, an ESP32 for everything with a safety requirement, a Raspberry Pi 5 with LiDAR for the rest, and a LoRa radio. A drive command only lasts 1000 ms, so anything that breaks stops the wheels. It also asks people to open doors. Private repo for now.
